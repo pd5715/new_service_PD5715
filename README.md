@@ -26,7 +26,7 @@ Projekt realizowany w ramach zaliczenia przedmiotu **System kontroli wersji** (s
 ### Pobranie repozytorium (klonowanie)
 Aby pobrać pełną kopię repozytorium wraz z historią zmian na dysk lokalny, użyj polecenia:
 ```bash
-git clone [https://github.com/pd5715/new_service_PD5715.git](https://github.com/pd5715/new_service_PD5715.git)
+git clone https://github.com/pd5715/new_service_PD5715.git
 cd new_service_PD5715
 ```
 
