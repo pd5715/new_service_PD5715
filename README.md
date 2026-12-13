@@ -48,12 +48,12 @@ git branch -a
 
 ## 4. Napotkane problemy i sposoby ich rozwiązania
 
-1. **Błąd `ERR_CONNECTION_REFUSED` dla `127.0.0.1` podczas autoryzacji GitHub w przeglądarce Opera:**
-   * *Przyczyna:* Aktywny VPN w przeglądarce Opera przekierowywał ruch lokalny do lokalnego serwera uwierzytelniania Git Credential Manager (`127.0.0.1`).
-   * *Rozwiązanie:* Wyłączenie VPN w Operze na czas logowania pozwoliło dokończyć uwierzytelnienie i wypchnąć repozytorium.
-2. **Ostrzeżenia dotyczące końców linii (`LF will be replaced by CRLF`):**
-   * *Przyczyna:* Praca w Git Bash na Windowsie przy zapisywaniu plików z poziomu powłoki.
-   * *Rozwiązanie:* Git obsługuje konwersję końców linii automatycznie, a dla plików graficznych (`*.png`) dodano regułę `*.png binary` w `.gitattributes`.
+1. `Błąd `ERR_CONNECTION_REFUSED` dla `127.0.0.1` podczas autoryzacji GitHub w przeglądarce Opera:**
+     * *Przyczyna:* Aktywny VPN w przeglądarce Opera przekierowywał ruch lokalny do lokalnego serwera uwierzytelniania Git Credential Manager (`127.0.0.1`).
+     * *Rozwiązanie:* Wyłączenie VPN w Operze na czas logowania pozwoliło dokończyć uwierzytelnienie i wypchnąć repozytorium.
+2. `Ostrzeżenia dotyczące końców linii (`LF will be replaced by CRLF`):**
+     * *Przyczyna:* Praca w Git Bash na Windowsie przy zapisywaniu plików z poziomu powłoki.
+     * *Rozwiązanie:* Git obsługuje konwersję końców linii automatycznie, a dla plików graficznych (`*.png`) dodano regułę `*.png binary` w `.gitattributes`.
 
 ---
 
