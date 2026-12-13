@@ -26,8 +26,9 @@ Projekt realizowany w ramach zaliczenia przedmiotu **System kontroli wersji** (s
 ### Pobranie repozytorium (klonowanie)
 Aby pobrać pełną kopię repozytorium wraz z historią zmian na dysk lokalny, użyj polecenia:
 ```bash
-git clone https://github.com/pd5715/new_service_PD5715.git
+git clone [https://github.com/pd5715/new_service_PD5715.git](https://github.com/pd5715/new_service_PD5715.git)
 cd new_service_PD5715
+```
 
 ---
 
@@ -62,3 +63,4 @@ Podczas wykonywania polecenia `git merge marketing` na gałęzi `main` Git zasto
 
 * **Dlaczego Git wybrał tryb Fast-forward:** Od momentu utworzenia gałęzi `marketing` z gałęzi `main` na gałęzi głównej `main` nie pojawiły się żadne nowe commity. Historia pomiędzy punktem rozgałęzienia a końcem gałęzi `marketing` była całkowicie liniowa, więc Git nie musiał tworzyć dodatkowego commita scalającego — wystarczyło przesunąć wskaźnik gałęzi `main` bezpośrednio na ostatni commit z gałęzi `marketing`.
 * **Czym różni się to od scalania w zadaniu `GIT_7`:** W zadaniu `GIT_7` gałęzie rozchodziły się równolegle i posiadały niezależne commity po punkcie rozgałęzienia, przez co historia nie była liniowa. W takiej sytuacji Git wykonuje klasyczne scalanie trójstronne (**3-way merge**), tworząc osobny commit scalający (oraz w razie potrzeby wymagając rozwiązania konfliktów).
+```
